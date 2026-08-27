@@ -1,0 +1,140 @@
+html,
+body {
+    height: 100vh;
+    background: url(imagens/jcbg.jpg) no-repeat center center fixed;
+}
+
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #b3b3b3;
+    display: flex;
+    flex-direction: column;
+    background-size: cover;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.head{
+    display: flex;            
+    justify-content: center;
+    align-items: center; 
+    text-align: center;
+    flex-direction: column;
+}
+
+.head__title{
+    font-size: 50px;
+    color: white;
+}
+
+.head__subtitle{
+    color: white;
+    background-color: rgb(0, 0, 0, 0.2);
+    font-size: 18px;
+    display: inline-block;
+    padding: 15px;
+    border-bottom: 2px solid white;
+}
+
+.main-nav{
+    margin: 30px auto;
+    padding: 5px;
+    gap: 5px;
+    display: flex;
+    max-width: 70%;
+    background-color: aliceblue;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.card{
+    display: flex;
+    margin: 5px;
+    width: 300px;
+    height: 200px;
+    justify-content: center;
+    align-items: flex-end;
+    border-radius: 10px;
+    transition: 0.5s;
+    text-decoration: none;
+}
+
+.card:hover{
+    transform: scale(1.04);
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.card__names{
+    margin: 0;
+    color: white;
+    padding: 6px;
+    height: fit-content;
+    text-align: center;
+    width: 100%;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    background-color: rgb(0, 0, 0, 0.7);
+}
+
+.item1{
+    background-size: contain;
+    background: url(imagens/AERO-BSB.jpg);
+}
+
+.item2{
+    background-size: cover;
+    background: url(imagens/BSB-MUB.jpg);
+}
+.item3{
+    background-size: cover;
+    background: url(imagens/SP-MUB.jpg);
+}
+.item4{
+    background-size: cover;
+    background: url(imagens/CPS-MUB.jpg);
+}
+
+.item5{
+    background-size: cover;
+    background: url(imagens/RJ-MUB.jpg);
+}
+.item6{
+    background-size: cover;
+    background: url(imagens/FORBEL-MUB.jpg);
+}
+.item7{
+    background-size: cover;
+    background: url(imagens/AERO-GRU.jpg);
+}
+.item8{
+    background-size: cover;
+    background: url(imagens/Metro-L5.png);
+}
+.item9{
+    background-size: cover;
+    background: url(imagens/Metro-123.jpg);
+}
+.item10{
+    background-size: cover;
+    background: url(imagens/Metro-L4.jpg);
+}
+.item11{
+    background-size: cover;
+    background: url(imagens/Metro-SSA.jpg);
+}
+.item12{
+    background-size: contain;
+    background-position: right bottom;
+    background: url(imagens/CARREFOUR.jpg);
+}

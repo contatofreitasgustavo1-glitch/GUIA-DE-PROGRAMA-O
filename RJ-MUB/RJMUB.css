@@ -1,0 +1,137 @@
+html, body{
+    height: 100vh;
+    background: url(../imagens/jcbg.jpg) no-repeat center center fixed;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    background-color: aliceblue;
+}
+
+div{
+    padding: 20px;
+    background-color: rgb(58, 94, 172);
+}
+
+.voltar{
+    position: fixed;      /* fica preso na tela */
+    top: 3em;            /* distância do topo */
+    right: 5em;          /* distância da direita */
+    text-decoration: none;
+    color: white;
+    z-index: 1000;        /* garante que fique por cima */
+    transition: 0.5s;
+}
+
+.voltar:hover{
+    transform: scale(1.2);
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+
+main{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.content{
+    padding: 5px;
+    gap: 5px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+}
+
+.card{
+    cursor: pointer;
+    color: white;
+    display: flex;
+    margin: 5px;
+    width: 200px;
+    justify-content: center;
+    align-items: flex-end;
+    border-radius: 10px;
+    transition: 0.5s;
+    text-decoration: none;
+    box-shadow: 5px 3px 5px 0px rgba(0, 0, 0, 0.5)
+}
+
+.card:hover, .card.selecionado{
+    transition: 0.2s;
+    outline: 2px solid rgb(0, 0, 0);
+    background-color: aliceblue;
+    color: black;
+}
+
+.SpecNome{
+  margin: 0;
+  text-transform: uppercase;
+  font-size: 0.65em;
+  text-align: center;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.5);
+  width: max-content;
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.altura {
+    font-size: 1.5em;
+    margin: 0;
+    writing-mode: vertical-lr; 
+    transform: rotate(180deg); 
+    align-self: center; 
+    text-align: start;
+    justify-self: center;
+    height: max-content;
+}
+
+/* largura centralizada no topo */
+.largura {
+    font-size: 1.5em;
+    margin: 0;
+    position: absolute;
+    top: 10px;            /* distância do topo do quadro */
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.formato {
+    color: white;
+    display: none;       /* começa escondido e o JS mostra o selecionado */
+    flex-direction: column;    
+    outline: 3px solid white;
+    background-color: rgba(0, 0, 0, 0.5);
+    box-sizing: border-box;
+    padding: 10px;
+    letter-spacing: 1px;
+    position: relative;   /* IMPORTANTE para posicionar filhos absolutos */
+}
+
+.detalhes {
+  margin: 0;
+  text-transform: uppercase;
+  font-size: 0.8em;
+  text-align: right;
+  letter-spacing: 1px;
+  color: white;
+  width: max-content;
+  position: absolute;
+  right: 10px;   /* distância da borda direita */
+  bottom: 10px;  /* distância da borda inferior */
+}
+
+.divisoria{
+    padding: 0;
+    display: flex;
+    background-color: transparent;
+    justify-content: space-between;
+    flex-grow: 1;
+}
